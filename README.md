@@ -162,17 +162,19 @@ The repository is organised around a sequence of reproducible analysis notebooks
 .
 ├── notebooks/
 │   ├── 00_data_audit.ipynb
-│   ├── 01_telemetry_exploration.ipynb
-│   ├── 02_data_preparation.ipynb
-│   ├── 03_baseline_model.ipynb
-│   └── 04_anomaly_detection.ipynb
+│   ├── 01_residual_conformal_monitor.ipynb
 │
-├── data/
-│   └── README.md
+├── data/raw
+│   └── segments.csv
 │
-├── figures/
+├── reports/figures/
+│   |── conformal_anomaly_confusion.png
+│   |── opssat_representative_telemetry.png
+│   |── residual_score_distribution.png
+│   |── segment_length_distribution.png
 │
 ├── requirements.txt
+├── .gitignore
 └── README.md
 ```
 
