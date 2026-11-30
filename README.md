@@ -66,22 +66,22 @@ A persistence forecasting model is also implemented as a baseline for comparison
 
 The absolute prediction residual is calculated as:
 
-\[
-r_t = |y_t-\hat y_t|
-\]
+```math
+r_t = |y_t \(- \hat{y}_t\vert{}\)
+```
 
 where:
 
-- \(y_t\) is the observed telemetry reading.
-- \(\hat y_t\) is the predicted telemetry reading.
+- $`y_t`$ is the observed telemetry reading.
+- $`\hat{y}_t`$ is the predicted telemetry reading.
 
 A segment-level anomaly score is then calculated using the 95th percentile of its absolute prediction residuals:
 
-\[
-S_{\mathrm{segment}}
-=
-Q_{0.95}(r_1,\ldots,r_n)
-\]
+```math
+\(S_{\mathrm{segment}} = Q_{0.95}\)(\(r_1, \ldots,\) r_n)
+```
+
+
 
 This score captures unusually large prediction errors while reducing sensitivity to isolated extreme observations compared with a maximum-residual score.
 
