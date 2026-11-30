@@ -145,10 +145,12 @@ An important aspect of the investigation is understanding how the number of obse
 
 The current analysis identified a negative Spearman correlation between nominal segment length and anomaly score:
 
+
 | Dataset | Spearman correlation | p-value |
 |---|---:|---:|
-| Calibration nominal segments | -0.687 | \(5.17\times10^{-7}\) |
-| Test nominal segments | -0.569 | \(6.07\times10^{-7}\) |
+| Calibration nominal segments | -0.687 | $5.17 \times 10^{-7}$ |
+| Test nominal segments | -0.569 | $6.07 \times 10^{-7}$ |
+
 
 These results suggest that shorter segments tend to produce higher or less stable residual quantile estimates, potentially affecting the comparability of anomaly scores across segments.
 
